@@ -64,3 +64,7 @@ Ahí arrastras las tarjetas como quieras.
 - Si borras una tarjeta en Notion, vuelve a aparecer en la siguiente vuelta mientras siga en Jira.
 - Si una tarea se borra en Jira, la tarjeta se queda en Notion; bórrala tú si ya no la quieres.
 - Si algo falla, el programa te dice qué revisar (token, enlace, permisos).
+
+## Licencia
+
+Este proyecto usa la licencia MIT. Mira el archivo [LICENSE](LICENSE).
