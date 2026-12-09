@@ -1,0 +1,6 @@
+bin/
+obj/
+publicado/
+.vs/
+*.user
+.DS_Store
