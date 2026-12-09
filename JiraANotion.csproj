@@ -7,6 +7,7 @@
     <Nullable>enable</Nullable>
     <RootNamespace>JiraANotion</RootNamespace>
     <AssemblyName>JiraANotion</AssemblyName>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
 
   <ItemGroup>
